@@ -1,0 +1,54 @@
+body{
+    background-color: beige;
+}
+header{
+    padding-left: 10px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+    margin: 0;
+}
+nav{
+    background-color:rgba(106, 171, 255, 0.573);
+    padding: 7px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+a{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-decoration: none;
+    font-size: 20px;
+    color: 0C2C55;
+}
+main {
+    max-width: 100%;
+    margin: auto;
+}
+
+section {
+    background: #fff;
+    margin-bottom: 2rem;
+    padding: 25px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.project-card {
+    background: #e9e9e9;
+    padding: 1rem;
+    margin-top: 1rem;
+    border-radius: 3px;
+}
+
+.footer >section{
+    color: #e9e9e9;
+    text-align: center;
+    padding: 1rem 0;
+    background-color: #333;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
